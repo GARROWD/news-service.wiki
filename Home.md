@@ -1,1 +1,1 @@
-- [**API Documentation**](./Documentation)
+- [**Documentation**](./Documentation)
