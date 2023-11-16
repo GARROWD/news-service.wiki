@@ -1,6 +1,3 @@
-
-# Documentation
-
 ## Introduction
 
 This documentation was generated using Swagger. You can also access it via `/docs/swagger-ui/index.html`
